@@ -9,7 +9,7 @@ Ensure the host system meets the following minimum requirements:
   - At least 4 CPU cores
   - At least 16 GB of RAM
   - At least 128 GB of free disk space
-  - 
+
 The more resources the better. Disk size can be painful to expand later.
 
 2) Variable Configuration
